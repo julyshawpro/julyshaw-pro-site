@@ -1,0 +1,159 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+  <!-- NAV -->
+  <nav>
+    <a href="/" class="logo">📚 July老师</a>
+    <ul class="nav-links">
+      <li><a href="#gallery">课堂风采</a></li>
+      <li><a href="#videos">教学视频</a></li>
+      <li><a href="#courses">课程体系</a></li>
+      <li><a href="#consult">咨询辅导</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>跟July老师<br/>拿下剑桥高分</h1>
+    <p class="tagline">
+      专注剑桥通用英语五级（MSE）体系教学，FCE · CAE · CPE 认证备考。
+      系统化课程 + 一对一辅导，带你从「能考」到「高分」。
+    </p>
+    <a href="#consult" class="cta">预约咨询 →</a>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <h2 class="section-title">课堂风采</h2>
+      <p class="section-subtitle">真实课堂，用心教学</p>
+      <div class="gallery">
+        <img src="https://placehold.co/600x450/FEF3C7/D97706?text=课堂照片+1" alt="课堂照片 1" />
+        <img src="https://placehold.co/600x450/FEF3C7/D97706?text=课堂照片+2" alt="课堂照片 2" />
+        <img src="https://placehold.co/600x450/FEF3C7/D97706?text=课堂照片+3" alt="课堂照片 3" />
+        <img src="https://placehold.co/600x450/FEF3C7/D97706?text=课堂照片+4" alt="课堂照片 4" />
+        <img src="https://placehold.co/600x450/FEF3C7/D97706?text=课堂照片+5" alt="课堂照片 5" />
+        <img src="https://placehold.co/600x450/FEF3C7/D97706?text=课堂照片+6" alt="课堂照片 6" />
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos">
+    <div class="container">
+      <h2 class="section-title">教学视频</h2>
+      <p class="section-subtitle">精选教学片段与备考干货</p>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-wrapper">
+            <video controls poster="https://placehold.co/800x450/FEF3C7/D97706?text=视频预览">
+              <source src="#" type="video/mp4" />
+              您的浏览器不支持视频播放
+            </video>
+          </div>
+          <div class="video-info">
+            <h3>FCE 写作高分技巧</h3>
+            <p>掌握 Essay & Review 核心写作框架</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <video controls poster="https://placehold.co/800x450/FEF3C7/D97706?text=视频预览">
+              <source src="#" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video-info">
+            <h3>CAE Use of English 精讲</h3>
+            <p>词形变换 + 完形填空满分策略</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses">
+    <div class="container">
+      <h2 class="section-title">课程体系</h2>
+      <p class="section-subtitle">剑桥通用英语五级（MSE）全阶段覆盖</p>
+      <div class="courses">
+        <div class="course-card">
+          <span class="level">B1 Preliminary</span>
+          <h3>PET 基础突破</h3>
+          <p>夯实听说读写基本功，从通用英语向学术英语过渡。适合初中及以上学员。</p>
+          <div class="price">¥3,980 / 期</div>
+        </div>
+        <div class="course-card">
+          <span class="level">B2 First</span>
+          <h3>FCE 高分冲刺</h3>
+          <p>系统训练 Use of English + Writing，掌握 Essay / Review / Report 等文体。</p>
+          <div class="price">¥5,980 / 期</div>
+        </div>
+        <div class="course-card">
+          <span class="level">C1 Advanced</span>
+          <h3>CAE 进阶特训</h3>
+          <p>高阶学术英语，阅读+听力深度训练。适合冲刺 C1 认证的学员。</p>
+          <div class="price">¥7,980 / 期</div>
+        </div>
+        <div class="course-card">
+          <span class="level">C2 Proficiency</span>
+          <h3>CPE 旗舰班</h3>
+          <p>剑桥最高级别。近母语级英语能力培养，学术/职业双场景覆盖。</p>
+          <div class="price">¥9,980 / 期</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSULT -->
+  <section id="consult">
+    <div class="container">
+      <h2 class="section-title">咨询 & 辅导</h2>
+      <p class="section-subtitle">个性化方案，针对性提升</p>
+      <div class="consult-grid">
+        <div class="consult-card">
+          <h3>📞 免费诊断</h3>
+          <div class="price">免费</div>
+          <ul class="features">
+            <li>英语水平摸底测试</li>
+            <li>15分钟在线沟通</li>
+            <li>个性化备考建议</li>
+          </ul>
+          <a href="#" class="btn btn-primary">预约诊断</a>
+        </div>
+        <div class="consult-card">
+          <h3>🎓 一对一辅导</h3>
+          <div class="price">¥500 / 课时</div>
+          <ul class="features">
+            <li>60分钟/课时</li>
+            <li>定制教学计划</li>
+            <li>课后练习+反馈</li>
+            <li>学习进度跟踪</li>
+          </ul>
+          <a href="#" class="btn btn-outline">了解更多</a>
+        </div>
+        <div class="consult-card">
+          <h3>🚀 冲刺包</h3>
+          <div class="price">¥3,980 / 月</div>
+          <ul class="features">
+            <li>每周3次一对一</li>
+            <li>全真模拟考试</li>
+            <li>写作精批精改</li>
+            <li>考前答疑通道</li>
+          </ul>
+          <a href="#" class="btn btn-primary">立即报名</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 July老师 · julyshaw.pro · 专注剑桥MSE英语教学</p>
+    <p style="margin-top: 8px;">
+      <a href="https://www.xiaohongshu.com/user/profile/xxx" target="_blank">小红书 · July老师（日常号）</a>
+    </p>
+  </footer>
+</Layout>
